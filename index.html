@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lux Furniture Marketplace</title>
+  <!-- Tailwind CSS via CDN (latest stable version) -->
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.1/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Header with site title and navigation links -->
+  <header class="bg-white shadow p-4">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-gray-900">Lux Furniture Marketplace</h1>
+      <nav class="space-x-4">
+        <a href="#register" class="text-gray-600 hover:text-gray-900">Register</a>
+        <a href="#payments" class="text-gray-600 hover:text-gray-900">Payment</a>
+        <a href="#home" class="text-gray-600 hover:text-gray-900">Home</a>
+        <a href="#about" class="text-gray-600 hover:text-gray-900">About</a>
+        <a href="#listings" class="text-gray-600 hover:text-gray-900">Marketplace</a>
+        <a href="#testimonials" class="text-gray-600 hover:text-gray-900">Testimonials</a>
+        <a href="#contact" class="text-gray-600 hover:text-gray-900">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero section -->
+  <section id="home" class="bg-cover bg-center h-[60vh] flex items-center justify-center text-white text-center" style="background-image: url('https://source.unsplash.com/featured/?furniture');">
+    <div class="bg-black bg-opacity-50 p-8 rounded">
+      <h2 class="text-4xl font-bold mb-4">Connecting Buyers & Sellers of Elegant Interiors</h2>
+      <p class="text-lg">Discover, sell, or buy premium furniture and décor effortlessly.</p>
+    </div>
+  </section>
+
+  <!-- About section -->
+  <section id="about" class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-4">About Lux Marketplace</h3>
+      <p class="text-gray-600">We are a digital hub for furniture and interior design professionals to showcase their products, and for customers to explore and connect directly with sellers.</p>
+    </div>
+  </section>
+
+  <!-- Marketplace section -->
+  <section id="listings" class="py-16 bg-gray-100">
+    <div class="max-w-6xl mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-10">Featured Listings</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white p-6 shadow rounded">
+          <img src="https://source.unsplash.com/300x200/?custom-furniture" alt="Custom Item" class="mb-4 rounded">
+          <h4 class="text-xl font-semibold">Modern Minimalist Desk</h4>
+          <p class="text-gray-600">Posted by <span class="font-semibold">WoodStyle Ltd.</span></p>
+        </div>
+        <div class="bg-white p-6 shadow rounded">
+          <img src="https://source.unsplash.com/300x200/?interior-design" alt="Decor" class="mb-4 rounded">
+          <h4 class="text-xl font-semibold">Interior Redesign Package</h4>
+          <p class="text-gray-600">Posted by <span class="font-semibold">Ama Decor Studio</span></p>
+        </div>
+        <div class="bg-white p-6 shadow rounded">
+          <img src="https://source.unsplash.com/300x200/?vintage-furniture" alt="Vintage" class="mb-4 rounded">
+          <h4 class="text-xl font-semibold">Vintage Lounge Chair</h4>
+          <p class="text-gray-600">Posted by <span class="font-semibold">RetroHome Traders</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registration section -->
+  <section id="register" class="py-16 bg-white">
+    <div class="max-w-3xl mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-6">Register Your Account</h3>
+      <p class="mb-4 text-gray-600">Join our platform to list your furniture, contact sellers, or manage your interior service profile.</p>
+      <form action="https://formsubmit.co/youremail@example.com" method="POST" class="space-y-4" aria-label="Registration Form">
+        <label for="full-name" class="sr-only">Full Name</label>
+        <input id="full-name" name="name" type="text" placeholder="Full Name" class="w-full p-3 border border-gray-300 rounded">
+
+        <label for="email" class="sr-only">Email Address</label>
+        <input id="email" name="email" type="email" placeholder="Email Address" class="w-full p-3 border border-gray-300 rounded">
+
+        <label for="password" class="sr-only">Password</label>
+        <input id="password" name="password" type="password" placeholder="Password" class="w-full p-3 border border-gray-300 rounded">
+
+        <label for="role" class="sr-only">Role</label>
+        <select id="role" name="role" class="w-full p-3 border border-gray-300 rounded">
+          <option value="">Register as...</option>
+          <option value="buyer">Buyer</option>
+          <option value="seller">Seller</option>
+        </select>
+
+        <button type="submit" class="bg-gray-800 text-white px-6 py-3 rounded hover:bg-gray-700">Create Account</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Payment Methods section -->
+  <section id="payments" class="py-16 bg-gray-100">
+    <div class="max-w-4xl mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-6">Payment Options (Coming Soon)</h3>
+      <p class="text-gray-600 mb-4">We’re working to integrate flexible and secure payment systems including:</p>
+      <ul class="text-left list-disc list-inside text-gray-700 max-w-md mx-auto">
+        <li>Debit/Credit Card (via Paystack, Stripe, etc.)</li>
+        <li>Mobile Money and Bank Transfer</li>
+        <li>Cryptocurrency Wallets (USDT, BTC)</li>
+        <li>Escrow Services for Large Purchases</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="testimonials" class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-10">What Users Say</h3>
+      <div class="space-y-6">
+        <blockquote class="text-gray-700">
+          “I sold my handcrafted table within 3 days of listing. Great exposure!” – <span class="font-semibold">Lilian K.</span>
+        </blockquote>
+        <blockquote class="text-gray-700">
+          “Found the perfect décor for my apartment and connected with a designer fast.” – <span class="font-semibold">Tunji E.</span>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact section -->
+  <section id="contact" class="py-16 bg-gray-100">
+    <div class="max-w-3xl mx-auto text-center">
+      <h3 class="text-3xl font-bold mb-6">Get in Touch</h3>
+      <p class="mb-4 text-gray-600">Need help setting up your listing or want to collaborate? Send us a message.</p>
+      <form class="space-y-4">
+        <input type="text" placeholder="Your Name" class="w-full p-3 border border-gray-300 rounded">
+        <input type="email" placeholder="Your Email" class="w-full p-3 border border-gray-300 rounded">
+        <textarea placeholder="Your Message" rows="4" class="w-full p-3 border border-gray-300 rounded"></textarea>
+        <button type="submit" class="bg-gray-800 text-white px-6 py-3 rounded hover:bg-gray-700">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white p-6 text-center text-sm text-gray-500" role="contentinfo">
+    <address class="not-italic">
+      &copy; 2025 Lux Furniture Marketplace. Connecting buyers and sellers in interior excellence.
+    </address>
+  </footer>
+</body>
+</html>
